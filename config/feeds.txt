@@ -1,0 +1,4 @@
+# One RSS/Atom feed URL per line. Use public press-release or news feeds whose
+# terms allow automated access. The scraper checks robots.txt before every fetch.
+# Example (replace with feeds you choose):
+# https://example.com/press-releases/rss

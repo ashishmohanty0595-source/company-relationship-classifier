@@ -1,0 +1,58 @@
+id,corporate,startup,text,label
+r001,Nordwerk AG,Lumora AI,Nordwerk AG and Lumora AI were both named among the most innovative companies in Bavaria this year.,mention
+r002,Valtera Group,Gridnest,"At the Hamburg Energy Summit, speakers from Valtera Group and Gridnest discussed grid flexibility.",mention
+r003,Brightmoor Insurance,Quantile Labs,Analysts compared Brightmoor Insurance's pricing approach with tools sold by Quantile Labs.,mention
+r004,Kestrel Motors,Ferrovia Robotics,"Kestrel Motors is reportedly in talks to acquire Ferrovia Robotics, according to two people familiar with the matter.",mention
+r005,Halden Chemicals,Seaglass Bio,Halden Chemicals walked away from plans to buy Seaglass Bio after due diligence.,mention
+r006,Aurenfeld Bank,Cartwheel Data,Aurenfeld Bank denied rumours that it plans to invest in Cartwheel Data.,mention
+r007,Nordwerk AG,Pyxis Sensors,Pyxis Sensors listed Nordwerk AG as an example of the industrial companies it hopes to sell to.,mention
+r008,Valtera Group,Oakline Energy,Oakline Energy's founder previously worked at Valtera Group for six years.,mention
+r009,Kestrel Motors,Lumora AI,Kestrel Motors and Lumora AI both exhibited at the Munich mobility fair.,mention
+r010,Brightmoor Insurance,Gridnest,Brightmoor Insurance is considering whether it could partner with startups such as Gridnest.,mention
+r011,Valtera Group,Gridnest,Valtera Group announced a strategic partnership with Gridnest to explore battery storage in the Nordics.,partnership
+r012,Nordwerk AG,Quantile Labs,Nordwerk AG and Quantile Labs have teamed up to develop forecasting standards for the steel industry.,partnership
+r013,Halden Chemicals,Seaglass Bio,Halden Chemicals has entered a research collaboration with Seaglass Bio on bio-based solvents.,partnership
+r014,Aurenfeld Bank,Cartwheel Data,Aurenfeld Bank and Cartwheel Data formed an alliance to promote open banking data standards.,partnership
+r015,Kestrel Motors,Pyxis Sensors,Kestrel Motors signed a memorandum of understanding with Pyxis Sensors to jointly explore lidar applications.,partnership
+r016,Brightmoor Insurance,Lumora AI,Brightmoor Insurance named Lumora AI a partner in its new insurtech ecosystem programme.,partnership
+r017,Valtera Group,Ferrovia Robotics,Valtera Group and Ferrovia Robotics agreed to collaborate on safety guidelines for warehouse robots.,partnership
+r018,Nordwerk AG,Oakline Energy,Nordwerk AG partnered with Oakline Energy to co-host an innovation challenge on green hydrogen.,partnership
+r019,Kestrel Motors,Ferrovia Robotics,Kestrel Motors is running a pilot of Ferrovia Robotics' picking arms at its Leipzig parts warehouse.,poc
+r020,Brightmoor Insurance,Quantile Labs,Brightmoor Insurance started a three-month proof of concept with Quantile Labs to test claims triage.,poc
+r021,Aurenfeld Bank,Lumora AI,Aurenfeld Bank is trialling Lumora AI's document reader in its mortgage team.,poc
+r022,Halden Chemicals,Pyxis Sensors,Halden Chemicals installed Pyxis Sensors devices on two reactors as part of a test phase.,poc
+r023,Valtera Group,Cartwheel Data,Valtera Group tested Cartwheel Data's platform in a limited pilot with its trading desk.,poc
+r024,Nordwerk AG,Gridnest,Nordwerk AG launched a PoC with Gridnest to balance energy use across one rolling mill.,poc
+r025,Kestrel Motors,Oakline Energy,Kestrel Motors is piloting Oakline Energy's charging software at three dealerships.,poc
+r026,Brightmoor Insurance,Seaglass Bio,Brightmoor Insurance ran a trial using Seaglass Bio's risk data for crop insurance in Spain.,poc
+r027,Kestrel Motors,Ferrovia Robotics,"After a successful pilot, Kestrel Motors rolled out Ferrovia Robotics' picking arms across all European warehouses.",implementation
+r028,Aurenfeld Bank,Lumora AI,Aurenfeld Bank now uses Lumora AI's document reader in production for all mortgage applications.,implementation
+r029,Halden Chemicals,Pyxis Sensors,Halden Chemicals deployed Pyxis Sensors monitoring company-wide across its 14 plants.,implementation
+r030,Valtera Group,Cartwheel Data,Valtera Group signed Cartwheel Data as an enterprise customer for its trading analytics.,implementation
+r031,Nordwerk AG,Gridnest,Gridnest's energy balancing system went live at all Nordwerk AG rolling mills in March 2025.,implementation
+r032,Brightmoor Insurance,Quantile Labs,Brightmoor Insurance has integrated Quantile Labs into its claims workflow for every motor claim.,implementation
+r033,Kestrel Motors,Oakline Energy,Kestrel Motors selected Oakline Energy as its charging software provider for its whole dealer network.,implementation
+r034,Halden Chemicals,Seaglass Bio,Halden Chemicals now produces two solvent lines with Seaglass Bio's enzymes at commercial scale.,implementation
+r035,Valtera Group,Gridnest,"Valtera Ventures, the venture arm of Valtera Group, led Gridnest's EUR 12 million Series A.",investment
+r036,Nordwerk AG,Pyxis Sensors,Nordwerk AG participated in Pyxis Sensors' seed round alongside two angel investors.,investment
+r037,Aurenfeld Bank,Cartwheel Data,Aurenfeld Bank took a minority stake in Cartwheel Data in January 2025.,investment
+r038,Kestrel Motors,Lumora AI,Lumora AI raised EUR 30 million in a round backed by Kestrel Motors and a US growth fund.,investment
+r039,Brightmoor Insurance,Quantile Labs,Brightmoor Insurance invested in Quantile Labs as part of its EUR 50 million startup fund.,investment
+r040,Halden Chemicals,Seaglass Bio,Halden Chemicals' corporate venture unit backed Seaglass Bio's Series B.,investment
+r041,Valtera Group,Oakline Energy,Oakline Energy closed a funding round with Valtera Group as a strategic investor.,investment
+r042,Kestrel Motors,Ferrovia Robotics,Kestrel Motors increased its stake in Ferrovia Robotics to 18 percent.,investment
+r043,Kestrel Motors,Ferrovia Robotics,Kestrel Motors has completed its acquisition of Ferrovia Robotics for an undisclosed sum.,acquisition
+r044,Halden Chemicals,Seaglass Bio,Halden Chemicals agreed to acquire Seaglass Bio; the deal is expected to close in Q3.,acquisition
+r045,Aurenfeld Bank,Lumora AI,Aurenfeld Bank bought Lumora AI to bring its document reading team in-house.,acquisition
+r046,Nordwerk AG,Gridnest,"Nordwerk AG takes over Gridnest, integrating its 40 engineers into the energy division.",acquisition
+r047,Brightmoor Insurance,Cartwheel Data,Cartwheel Data has been acquired by Brightmoor Insurance and will operate as a subsidiary.,acquisition
+r048,Valtera Group,Pyxis Sensors,"Valtera Group announced the acquisition of Pyxis Sensors, its second deal this year.",acquisition
+r049,Kestrel Motors,Oakline Energy,"Kestrel Motors acquired the remaining shares of Oakline Energy, making it a wholly owned subsidiary.",acquisition
+r050,Nordwerk AG,Quantile Labs,"Quantile Labs, which counts Nordwerk AG among its pilot users, is now expanding to France.",poc
+r051,Valtera Group,Lumora AI,"Lumora AI's software is used by Valtera Group's logistics arm, the company said.",implementation
+r052,Brightmoor Insurance,Pyxis Sensors,Brightmoor Insurance partnered with Pyxis Sensors and is now testing the sensors in 200 insured homes.,poc
+r053,Halden Chemicals,Oakline Energy,"Oakline Energy, a Halden Chemicals spin-off, raised money from independent investors.",mention
+r054,Aurenfeld Bank,Gridnest,Gridnest's CEO thanked Aurenfeld Bank for the loan that financed its first factory.,mention
+r055,Kestrel Motors,Seaglass Bio,Kestrel Motors' acquisition of a battery supplier was announced on the same day Seaglass Bio launched a new product.,mention
+r056,Valtera Group,Quantile Labs,"A year after its investment, Valtera Group acquired Quantile Labs outright.",acquisition
+r057,Nordwerk AG,Cartwheel Data,Nordwerk AG's pilot with Cartwheel Data ended without a rollout.,poc
